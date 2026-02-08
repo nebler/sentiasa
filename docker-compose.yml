@@ -1,0 +1,17 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+    environment:
+      PORT: 3000
+      BETTER_AUTH_URL: http://localhost:3000
+      DATABASE_URL: /data/daily-goals.db
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./.data:/data
+    command: sh -c "npm run migrate && npm run start:prod"
+

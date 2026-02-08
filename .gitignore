@@ -1,0 +1,9 @@
+node_modules
+.env
+.DS_Store
+.vinxi
+.dist
+coverage
+*.db
+*.db-shm
+*.db-wal

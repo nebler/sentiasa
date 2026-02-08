@@ -1,0 +1,45 @@
+{
+  "name": "daily-goals",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "start": "vite preview",
+    "start:prod": "node dist/server/server.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "migrate": "tsx scripts/migrate.ts",
+    "cron:pregenerate": "node scripts/cron-pregenerate.mjs"
+  },
+  "dependencies": {
+    "@tanstack/ai": "^0.4.2",
+    "@tanstack/ai-openai": "^0.4.0",
+    "@tanstack/react-query": "^5.66.8",
+    "@tanstack/react-router": "^1.131.35",
+    "@tanstack/react-router-devtools": "^1.131.35",
+    "@tanstack/react-start": "^1.131.35",
+    "better-auth": "^1.4.0",
+    "better-sqlite3": "^12.1.0",
+    "clsx": "^2.1.1",
+    "kysely": "^0.28.8",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.9",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.13.1",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "tailwindcss": "^4.0.9",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vinxi": "^0.5.11",
+    "vite": "^7.3.1",
+    "vite-tsconfig-paths": "^5.1.4",
+    "vitest": "^3.0.4"
+  }
+}
